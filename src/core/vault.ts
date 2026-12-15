@@ -130,17 +130,21 @@ export function getGroupTree(vault: OpenedVault): GroupView {
   return buildGroup(vault, vault.db.getDefaultGroup());
 }
 
-export function listEntries(vault: OpenedVault, groupId: string): EntrySummary[] {
-  const group = findGroup(vault.db.getDefaultGroup(), groupId);
-  if (!group) return [];
-  return group.entries.map((entry) => ({
+export function toEntrySummary(vault: OpenedVault, entry: KdbxEntry): EntrySummary {
+  return {
     id: entry.uuid.id,
-    groupId: group.uuid.id,
+    groupId: entry.parentGroup?.uuid.id ?? '',
     title: plainText(entry.fields.get('Title')),
     username: plainText(entry.fields.get('UserName')),
     url: plainText(entry.fields.get('URL')),
     icon: resolveIcon(vault, entry.icon, entry.customIcon),
-  }));
+  };
+}
+
+export function listEntries(vault: OpenedVault, groupId: string): EntrySummary[] {
+  const group = findGroup(vault.db.getDefaultGroup(), groupId);
+  if (!group) return [];
+  return group.entries.map((entry) => toEntrySummary(vault, entry));
 }
 
 export function getEntry(vault: OpenedVault, entryId: string): EntryDetail | null {
