@@ -3,15 +3,25 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "vitest run"
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "tauri": "tauri"
   },
   "dependencies": {
     "hash-wasm": "4.13.0",
-    "kdbxweb": "2.1.1"
+    "kdbxweb": "2.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@tauri-apps/cli": "2.13.1",
     "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "typescript": "7.0.2",
+    "vite": "8.4.3",
     "vitest": "5.1.2"
   }
 }
