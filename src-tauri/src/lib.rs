@@ -5,6 +5,21 @@ pub fn run() {
   tauri::Builder::default()
     .manage(clipboard::ClipboardState::default())
     .invoke_handler(tauri::generate_handler![clipboard::platform::copy_secret])
+    .setup(|app| {
+      // Release only: exclude the main window from screenshots, recordings and
+      // screen sharing. Fail-closed: any error aborts startup.
+      #[cfg(not(debug_assertions))]
+      {
+        use tauri::Manager;
+        app
+          .get_webview_window("main")
+          .ok_or("main window not found: cannot enable content protection")?
+          .set_content_protected(true)?;
+      }
+      #[cfg(debug_assertions)]
+      let _ = app;
+      Ok(())
+    })
     .build(tauri::generate_context!())
     .expect("error while building tauri application")
     .run(|app, event| {
