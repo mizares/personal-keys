@@ -1,4 +1,5 @@
 mod clipboard;
+mod system_lock;
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
@@ -18,6 +19,8 @@ pub fn run() {
       }
       #[cfg(debug_assertions)]
       let _ = app;
+      // Debug and release: emit `system-lock` on sleep, screen lock and user switch.
+      system_lock::register(app.handle())?;
       Ok(())
     })
     .build(tauri::generate_context!())
