@@ -1,7 +1,7 @@
 {
   "$schema": "../gen/schemas/desktop-schema.json",
   "identifier": "main",
-  "description": "capability for the main window, only the concealed clipboard command granted",
+  "description": "capability for the main window: the concealed clipboard command and listening to events (no emit)",
   "windows": ["main"],
-  "permissions": ["allow-copy-secret"]
+  "permissions": ["allow-copy-secret", "core:event:allow-listen", "core:event:allow-unlisten"]
 }
