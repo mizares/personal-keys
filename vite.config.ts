@@ -9,5 +9,6 @@ export default defineConfig({
     strictPort: true,
     watch: { ignored: ['**/src-tauri/**'] },
   },
-  build: { target: 'safari16' },
+  // Sin data: URLs: la CSP (default-src 'self') las bloquea.
+  build: { target: 'safari16', assetsInlineLimit: 0 },
 });

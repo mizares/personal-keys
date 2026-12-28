@@ -1,0 +1,16 @@
+/* Subconjunto latino de las fuentes variables de @fontsource-variable 6.0.0 (licencias OFL en public/licenses.txt). */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: block;
+  src: url('../assets/fonts/rubik-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: block;
+  src: url('../assets/fonts/pixelify-sans-latin-wght-normal.woff2') format('woff2');
+}
