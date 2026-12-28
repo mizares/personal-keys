@@ -1,8 +1,9 @@
 /*! @license
 Iconos de Lucide (https://lucide.dev): lock, eye, eye-off, circle-alert, loader-circle,
 search, x, chevron-left, chevron-right, chevron-down, folder, folder-open, search-x,
-mouse-pointer-click, key, globe, triangle-alert, server, folder-check, message-circle,
-puzzle, notebook-pen, plug, id-card, file-text, camera, rss, key-round, zap, scan-line,
+mouse-pointer-click, copy, external-link, circle-check, key, globe, triangle-alert, server,
+folder-check, message-circle, puzzle, notebook-pen, plug, id-card, file-text, camera, rss,
+key-round, zap, scan-line,
 sparkles, disc-3, monitor, mail, settings, clipboard-check, file-plus, screen-share,
 battery-charging, inbox, save, hard-drive, file-question-mark, square-terminal, terminal,
 printer, layout-grid, play, sliders-horizontal, globe-lock, archive, landmark, computer,
@@ -11,7 +12,7 @@ folder-archive, lock-open, file-lock, check, pen, image, book, list, user-key, w
 house, star, bird, feather, apple, book-open-text, banknote, badge-check y smartphone.
 Derivados de Feather: lock, circle-alert, search, x, chevron-left, chevron-right,
 chevron-down, key, triangle-alert, server, rss, monitor, terminal, clock, trash-2, info,
-check, feather y smartphone.
+check, feather, smartphone y external-link.
 
 ISC License
 
@@ -196,6 +197,34 @@ export function MousePointerClickIcon(props: IconProps) {
       <path d="m6 12-1.9 2" />
       <path d="M7.2 2.2 8 5.1" />
       <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
+    </Icon>
+  );
+}
+
+export function CopyIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+    </Icon>
+  );
+}
+
+export function ExternalLinkIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M15 3h6v6" />
+      <path d="M10 14 21 3" />
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+    </Icon>
+  );
+}
+
+export function CircleCheckIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <circle cx="12" cy="12" r="10" />
+      <path d="m16 9-5.5 5.5L8 12" />
     </Icon>
   );
 }

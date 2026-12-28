@@ -283,7 +283,10 @@ describe('MainScreen', () => {
         groupTree,
         entries: () => [],
         search: () => [],
+        entry: () => null,
         customIcon: noIcon,
+        copy: async () => {},
+        openUrl: async () => {},
       }),
     );
   }

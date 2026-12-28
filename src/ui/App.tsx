@@ -1,3 +1,4 @@
+import { copy, openUrl } from '../platform/tauri';
 import { session } from '../state/session';
 import { useSession } from '../state/useSession';
 import { MainScreen } from './main/MainScreen';
@@ -14,7 +15,10 @@ export function App() {
         groupTree={session.groupTree}
         entries={session.entries}
         search={session.search}
+        entry={session.entry}
         customIcon={session.customIcon}
+        copy={copy}
+        openUrl={openUrl}
       />
     );
   }

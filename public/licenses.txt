@@ -199,8 +199,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 ========================================================================
 Iconos Lucide (https://lucide.dev): lock, eye, eye-off, circle-alert,
 loader-circle, search, x, chevron-left, chevron-right, chevron-down,
-folder, folder-open, search-x, mouse-pointer-click, key, globe,
-triangle-alert, server, folder-check, message-circle, puzzle,
+folder, folder-open, search-x, mouse-pointer-click, copy,
+external-link, circle-check, key, globe, triangle-alert, server,
+folder-check, message-circle, puzzle,
 notebook-pen, plug, id-card, file-text, camera, rss, key-round, zap,
 scan-line, sparkles, disc-3, monitor, mail, settings, clipboard-check,
 file-plus, screen-share, battery-charging, inbox, save, hard-drive,
@@ -231,8 +232,8 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ========================================================================
 Iconos Feather, de los que derivan lock, circle-alert, search, x,
 chevron-left, chevron-right, chevron-down, key, triangle-alert, server,
-rss, monitor, terminal, clock, trash-2, info, check, feather y
-smartphone.
+rss, monitor, terminal, clock, trash-2, info, check, feather,
+smartphone y external-link.
 ========================================================================
 
 The MIT License (MIT) (for the Feather icons listed above)

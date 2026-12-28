@@ -92,20 +92,28 @@
 .pk-field { display: flex; align-items: center; min-height: 64px; padding: var(--mz-space-2) var(--mz-space-2) var(--mz-space-2) var(--mz-space-4); }
 .pk-field + .pk-field { border-top: 1px solid var(--mz-border-subtle); }
 .pk-field__text { flex: 1; min-width: 0; }
-.pk-field dt { color: var(--mz-text-secondary); font: var(--mz-type-caption); }
+.pk-field dt { color: var(--mz-text-secondary); font: var(--mz-type-caption); overflow-wrap: anywhere; }
 .pk-field dd { margin: 0; font: var(--mz-type-body); overflow-wrap: anywhere; }
-.pk-field dd.is-code { font: var(--mz-type-code); font-size: 1rem; }
+.pk-field dd.is-code { font: var(--mz-type-code); font-size: 1rem; white-space: pre-wrap; }
 .pk-field dd.is-hidden { letter-spacing: 3px; }
 .pk-field dd.is-notes { white-space: pre-line; font: var(--mz-type-body-sm); }
-.pk-field .mz-icon-button { color: var(--mz-text-secondary); }
+/* Lo que tiene botón de copiar solo se copia con él (security.md §3). */
+.pk-field dd.is-locked { -webkit-user-select: none; user-select: none; }
+/* Arriba: si el valor crece al mostrarse, el ojo no se mueve bajo el puntero. */
+.pk-field .mz-icon-button { align-self: flex-start; margin-top: 2px; color: var(--mz-text-secondary); }
+.pk-field .pk-reveal { touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.pk-main .pk-reveal svg { pointer-events: none; }
+.pk-field .mz-icon-button:focus-visible { outline-offset: -2px; }
 .pk-field .mz-icon-button.is-done { color: var(--mz-status-success-fg); }
 .pk-section { display: flex; flex-direction: column; gap: var(--mz-space-2); }
 .pk-section h2 { margin: 0; font: var(--mz-type-label); }
 .pk-tags { display: flex; flex-wrap: wrap; gap: var(--mz-space-2); margin: 0; padding: 0; list-style: none; }
+.pk-tags .mz-badge { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 .pk-dates { display: flex; flex-wrap: wrap; gap: var(--mz-space-1) var(--mz-space-6); margin: 0; color: var(--mz-text-secondary); font: var(--mz-type-body-sm); }
 
 .pk-main .pk-detail__scroll.has-toast { padding-bottom: 112px; }
 .pk-toast { position: absolute; right: var(--mz-space-4); bottom: var(--mz-space-4); left: var(--mz-space-4); display: flex; justify-content: center; }
+.pk-toast > div { min-width: 0; }
 .pk-toast .mz-alert { width: auto; }
 
 /* Vacíos */

@@ -1,9 +1,10 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import type { EntrySummary, GroupView } from '../../core/types';
-import { ChevronLeftIcon, FolderIcon, MousePointerClickIcon } from '../icons';
+import type { EntryDetail as Entry, EntrySummary, GroupView } from '../../core/types';
+import { ChevronLeftIcon, MousePointerClickIcon } from '../icons';
 import type { LoadCustomIcon } from '../VaultIcon';
 import { EmptyState } from './EmptyState';
-import { countText, EntryList, EntryTile, titleText } from './EntryList';
+import { EntryDetail } from './EntryDetail';
+import { countText, EntryList } from './EntryList';
 import { GroupList } from './GroupList';
 import { findGroup, groupPaths } from './groups';
 import { TopBar } from './TopBar';
@@ -22,7 +23,10 @@ type MainScreenProps = {
   groupTree: () => GroupView | null;
   entries: (groupId: string) => EntrySummary[] | null;
   search: (query: string) => EntrySummary[] | null;
+  entry: (entryId: string) => Entry | null;
   customIcon: LoadCustomIcon;
+  copy: (value: string) => Promise<void>;
+  openUrl: (url: string) => Promise<void>;
 };
 
 /** Every piece of state lives here, so locking discards it all. */
@@ -32,7 +36,10 @@ export function MainScreen({
   groupTree,
   entries,
   search,
+  entry,
   customIcon,
+  copy,
+  openUrl,
 }: MainScreenProps) {
   const [pickedGroupId, setGroupId] = useState<string | null>(null);
   const [expanded, setExpanded] = useState<ReadonlySet<string>>(new Set());
@@ -67,6 +74,7 @@ export function MainScreen({
 
   if (!root) return null;
 
+  const detail = selected ? entry(selected.id) : null;
   const paths = groupPaths(root);
   const title = searching ? 'Toda la bóveda' : (findGroup(root, groupId)?.name ?? '');
   // Sin entrada no hay detalle que mostrar ni botón para salir de él.
@@ -148,20 +156,17 @@ export function MainScreen({
                   {title}
                 </span>
               </div>
-              <div className="pk-detail__scroll">
-                <div className="pk-detail__inner">
-                  <header className="pk-detail__head">
-                    <EntryTile icon={selected.icon} large customIcon={customIcon} />
-                    <div>
-                      <h1>{titleText(selected.title)}</h1>
-                      <p className="pk-detail__path">
-                        <FolderIcon />
-                        <span className="pk-ellipsis">{paths.get(selected.groupId)}</span>
-                      </p>
-                    </div>
-                  </header>
-                </div>
-              </div>
+              {detail && (
+                <EntryDetail
+                  // Con otra entrada se descartan lo mostrado y los avisos.
+                  key={detail.id}
+                  entry={detail}
+                  path={paths.get(detail.groupId)}
+                  customIcon={customIcon}
+                  copy={copy}
+                  openUrl={openUrl}
+                />
+              )}
             </>
           ) : (
             <EmptyState
