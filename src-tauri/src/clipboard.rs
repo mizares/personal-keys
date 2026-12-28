@@ -24,24 +24,11 @@ pub struct ClipboardState {
 #[cfg(target_os = "macos")]
 pub mod platform {
     use super::*;
+    use crate::main_thread::on_main;
     use objc2_app_kit::{NSPasteboard, NSPasteboardContentsOptions, NSPasteboardTypeString};
     use objc2_foundation::{NSData, NSString};
     use std::sync::atomic::Ordering;
-    use std::sync::mpsc;
     use tauri::{AppHandle, Manager};
-
-    /// Runs `f` on the main thread (AppKit requirement) and returns its result.
-    fn on_main<R: Send + 'static>(
-        app: &AppHandle,
-        f: impl FnOnce() -> R + Send + 'static,
-    ) -> Result<R, String> {
-        let (tx, rx) = mpsc::channel();
-        app.run_on_main_thread(move || {
-            let _ = tx.send(f());
-        })
-        .map_err(|_| "main-thread-unavailable".to_string())?;
-        rx.recv().map_err(|_| "main-thread-unavailable".to_string())
-    }
 
     /// Writes `value` concealed and current-host-only; returns the resulting `changeCount`.
     fn write(value: &str) -> Result<isize, String> {

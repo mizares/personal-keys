@@ -1,4 +1,7 @@
 mod clipboard;
+#[cfg(target_os = "macos")]
+mod main_thread;
+mod open_url;
 mod system_lock;
 mod vault_file;
 
@@ -10,6 +13,7 @@ pub fn run() {
     .manage(vault_file::VaultFileState::default())
     .invoke_handler(tauri::generate_handler![
       clipboard::platform::copy_secret,
+      open_url::platform::open_url,
       vault_file::pick_vault_file,
       vault_file::current_vault,
       vault_file::read_vault_file
