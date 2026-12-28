@@ -1,6 +1,17 @@
 /*! @license
-Iconos de Lucide (https://lucide.dev): lock, file, eye, eye-off, circle-alert y loader-circle.
-Derivados de Feather: lock, file, eye, eye-off y circle-alert.
+Iconos de Lucide (https://lucide.dev): lock, eye, eye-off, circle-alert, loader-circle,
+search, x, chevron-left, chevron-right, chevron-down, folder, folder-open, search-x,
+mouse-pointer-click, key, globe, triangle-alert, server, folder-check, message-circle,
+puzzle, notebook-pen, plug, id-card, file-text, camera, rss, key-round, zap, scan-line,
+sparkles, disc-3, monitor, mail, settings, clipboard-check, file-plus, screen-share,
+battery-charging, inbox, save, hard-drive, file-question-mark, square-terminal, terminal,
+printer, layout-grid, play, sliders-horizontal, globe-lock, archive, landmark, computer,
+clock, mail-search, flag, cpu, trash-2, sticky-note, calendar-x, info, package,
+folder-archive, lock-open, file-lock, check, pen, image, book, list, user-key, wrench,
+house, star, bird, feather, apple, book-open-text, banknote, badge-check y smartphone.
+Derivados de Feather: lock, circle-alert, search, x, chevron-left, chevron-right,
+chevron-down, key, triangle-alert, server, rss, monitor, terminal, clock, trash-2, info,
+check, feather y smartphone.
 
 ISC License
 
@@ -42,9 +53,9 @@ SOFTWARE.
 */
 import type { ReactNode } from 'react';
 
-type IconProps = { className?: string };
+export type IconProps = { className?: string };
 
-function Icon({ className, children }: IconProps & { children: ReactNode }) {
+export function Icon({ className, children }: IconProps & { children: ReactNode }) {
   return (
     <svg
       className={className}
@@ -66,15 +77,6 @@ export function LockIcon(props: IconProps) {
     <Icon {...props}>
       <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
       <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-    </Icon>
-  );
-}
-
-export function FileIcon(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
-      <path d="M14 2v4a2 2 0 0 0 2 2h4" />
     </Icon>
   );
 }
@@ -113,6 +115,87 @@ export function LoaderCircleIcon(props: IconProps) {
   return (
     <Icon {...props}>
       <path d="M21 12a9 9 0 1 1-6.219-8.56" />
+    </Icon>
+  );
+}
+
+export function SearchIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m21 21-4.34-4.34" />
+      <circle cx="11" cy="11" r="8" />
+    </Icon>
+  );
+}
+
+export function XIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+    </Icon>
+  );
+}
+
+export function ChevronLeftIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m15 18-6-6 6-6" />
+    </Icon>
+  );
+}
+
+export function ChevronRightIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m9 18 6-6-6-6" />
+    </Icon>
+  );
+}
+
+export function ChevronDownIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m6 9 6 6 6-6" />
+    </Icon>
+  );
+}
+
+export function FolderIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+    </Icon>
+  );
+}
+
+export function FolderOpenIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2" />
+    </Icon>
+  );
+}
+
+export function SearchXIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m13.5 8.5-5 5" />
+      <path d="m8.5 8.5 5 5" />
+      <circle cx="11" cy="11" r="8" />
+      <path d="m21 21-4.3-4.3" />
+    </Icon>
+  );
+}
+
+export function MousePointerClickIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M14 4.1 12 6" />
+      <path d="m5.1 8-2.9-.8" />
+      <path d="m6 12-1.9 2" />
+      <path d="M7.2 2.2 8 5.1" />
+      <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" />
     </Icon>
   );
 }

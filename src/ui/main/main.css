@@ -1,0 +1,145 @@
+
+/* Pantalla principal. Solo composición: colores, tipografía y controles vienen de mizares.css. */
+.pk-main {
+  position: relative;
+  container: pk-main / size;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+  overflow: hidden;
+  background: var(--mz-bg-canvas);
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+}
+.pk-main *, .pk-main *::before { box-sizing: border-box; }
+.pk-list, .pk-detail__scroll { scrollbar-width: thin; scrollbar-color: var(--mz-border-strong) transparent; }
+/* El canvas es el de los iconos propios de la bóveda. */
+.pk-main :is(svg, canvas) { flex: none; width: 20px; height: 20px; }
+.pk-main__grid {
+  display: grid;
+  grid-template: 64px minmax(0, 1fr) / 264px 316px minmax(0, 1fr);
+  height: 100%;
+}
+
+/* Barra superior */
+.pk-bar { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; border-bottom: 1px solid var(--mz-border-subtle); }
+.pk-bar__vault { display: flex; align-items: center; gap: var(--mz-space-2); min-width: 0; padding: 0 var(--mz-space-4); color: var(--mz-text-secondary); font: var(--mz-type-body-sm); }
+.pk-bar__vault span, .pk-ellipsis { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pk-search { position: relative; grid-column: 2 / 3; margin: 0 var(--mz-space-3); }
+.pk-search > svg { position: absolute; top: 12px; left: 12px; color: var(--mz-text-secondary); pointer-events: none; }
+.pk-search .mz-field__input { padding-left: 40px; padding-right: 44px; }
+.pk-search .mz-icon-button { position: absolute; top: 0; right: 0; color: var(--mz-text-secondary); }
+.pk-bar__lock { justify-self: end; margin-right: var(--mz-space-4); }
+
+/* Columnas */
+.pk-col { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; }
+.pk-col + .pk-col { border-left: 1px solid var(--mz-border-subtle); }
+.pk-col--groups { background: var(--mz-bg-surface); }
+.pk-col__head { display: flex; align-items: center; gap: var(--mz-space-2); min-height: 56px; padding: var(--mz-space-2) var(--mz-space-4); }
+.pk-col__head h2 { flex: 1; margin: 0; font: var(--mz-type-label); }
+.pk-col__head > span { color: var(--mz-text-secondary); font: var(--mz-type-body-sm); white-space: nowrap; }
+.pk-back { display: none; }
+.pk-list { flex: 1; min-height: 0; margin: 0; padding: 0 var(--mz-space-2) var(--mz-space-4); overflow-y: auto; list-style: none; }
+.pk-list ul { margin: 0; padding: 0; list-style: none; }
+.pk-col--groups > .pk-list { padding-top: var(--mz-space-2); }
+
+/* Grupos: la fila elige; el botón de la derecha despliega */
+.pk-group { display: flex; align-items: center; border-radius: var(--mz-radius-sm); }
+.pk-group__pick { display: flex; flex: 1; align-items: center; gap: var(--mz-space-3); min-width: 0; min-height: 44px; margin: 0; padding: 0 0 0 calc(var(--mz-space-2) + var(--pk-level, 0) * 20px); border: 0; border-radius: inherit; background: none; color: inherit; font: var(--mz-type-body-sm); text-align: left; cursor: pointer; }
+.pk-group__pick > svg { color: var(--mz-text-secondary); }
+.pk-group__pick > .pk-ellipsis { flex: 1; }
+.pk-group__count { min-width: 20px; color: var(--mz-text-secondary); font: var(--mz-type-caption); text-align: right; }
+.pk-group__space { flex: none; width: 44px; }
+.pk-group .mz-icon-button { color: var(--mz-text-secondary); }
+.pk-list__cut { margin-top: var(--mz-space-2); padding-top: var(--mz-space-2); border-top: 1px solid var(--mz-border-subtle); }
+
+/* Firma de la marca: fija al pie; la lista de grupos se desplaza por encima */
+.pk-brand { display: flex; flex: none; align-items: center; justify-content: center; gap: var(--mz-space-2); padding: var(--mz-space-2) var(--mz-space-4); border-top: 1px solid var(--mz-border-subtle); color: var(--mz-text-secondary); font: var(--mz-type-title-md); font-size: 1rem; line-height: 1.5rem; }
+.pk-brand img { display: block; width: 24px; height: 24px; }
+
+/* Entradas */
+.pk-entry { display: flex; align-items: center; gap: var(--mz-space-3); width: 100%; min-height: 60px; margin: 0; padding: var(--mz-space-2); border: 0; border-radius: var(--mz-radius-sm); background: none; color: inherit; text-align: left; cursor: pointer; }
+.pk-entry__text { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.pk-entry__title { font: var(--mz-type-body-sm); font-weight: 600; }
+.pk-entry__sub { color: var(--mz-text-secondary); font: var(--mz-type-body-sm); }
+.pk-entry__title.is-protected { color: var(--mz-text-secondary); font-weight: 400; font-style: italic; }
+
+.pk-tile { display: flex; flex: none; align-items: center; justify-content: center; width: 40px; height: 40px; overflow: hidden; border: 1px solid var(--mz-border-subtle); border-radius: var(--mz-radius-sm); background: var(--mz-bg-surface); color: var(--mz-text-secondary); }
+.pk-main .pk-tile--custom canvas { width: 24px; height: 24px; }
+.pk-tile--lg { width: 56px; height: 56px; border-radius: var(--mz-radius-md); color: var(--mz-text-accent); }
+.pk-main .pk-tile--lg :is(svg, canvas) { width: 28px; height: 28px; }
+.pk-main .pk-tile--lg.pk-tile--custom canvas { width: 36px; height: 36px; }
+
+.pk-group:hover, .pk-entry:hover { background: color-mix(in srgb, var(--mz-text-accent) 6%, transparent); }
+.pk-group.is-current, .pk-entry[aria-current="true"] { background: color-mix(in srgb, var(--mz-text-accent) 14%, transparent); }
+.pk-group.is-current .pk-group__pick { color: var(--mz-text-accent); font-weight: 600; }
+.pk-group.is-current .pk-group__pick > svg { color: inherit; }
+.pk-main :is(.pk-group__pick, .pk-entry, .pk-group .mz-icon-button, .pk-back):focus-visible { outline: 2px solid var(--mz-border-focus); outline-offset: -2px; }
+
+/* Detalle */
+.pk-detail { position: relative; }
+.pk-detail__scroll { flex: 1; min-height: 0; overflow-y: auto; padding: var(--mz-space-6); }
+.pk-detail__inner { display: flex; flex-direction: column; gap: var(--mz-space-6); max-width: 640px; }
+.pk-detail__head { display: flex; align-items: center; gap: var(--mz-space-4); }
+.pk-detail__head > div:last-child { min-width: 0; flex: 1; }
+.pk-detail__head h1 { margin: 0; font: var(--mz-type-heading); overflow-wrap: anywhere; }
+.pk-detail__path { display: flex; align-items: center; gap: var(--mz-space-1); margin: 0; color: var(--mz-text-secondary); font: var(--mz-type-body-sm); }
+.pk-main .pk-detail__path :is(svg, canvas) { width: 16px; height: 16px; }
+.pk-fields { margin: 0; border: 1px solid var(--mz-border-subtle); border-radius: var(--mz-radius-md); }
+.pk-field { display: flex; align-items: center; min-height: 64px; padding: var(--mz-space-2) var(--mz-space-2) var(--mz-space-2) var(--mz-space-4); }
+.pk-field + .pk-field { border-top: 1px solid var(--mz-border-subtle); }
+.pk-field__text { flex: 1; min-width: 0; }
+.pk-field dt { color: var(--mz-text-secondary); font: var(--mz-type-caption); }
+.pk-field dd { margin: 0; font: var(--mz-type-body); overflow-wrap: anywhere; }
+.pk-field dd.is-code { font: var(--mz-type-code); font-size: 1rem; }
+.pk-field dd.is-hidden { letter-spacing: 3px; }
+.pk-field dd.is-notes { white-space: pre-line; font: var(--mz-type-body-sm); }
+.pk-field .mz-icon-button { color: var(--mz-text-secondary); }
+.pk-field .mz-icon-button.is-done { color: var(--mz-status-success-fg); }
+.pk-section { display: flex; flex-direction: column; gap: var(--mz-space-2); }
+.pk-section h2 { margin: 0; font: var(--mz-type-label); }
+.pk-tags { display: flex; flex-wrap: wrap; gap: var(--mz-space-2); margin: 0; padding: 0; list-style: none; }
+.pk-dates { display: flex; flex-wrap: wrap; gap: var(--mz-space-1) var(--mz-space-6); margin: 0; color: var(--mz-text-secondary); font: var(--mz-type-body-sm); }
+
+.pk-main .pk-detail__scroll.has-toast { padding-bottom: 112px; }
+.pk-toast { position: absolute; right: var(--mz-space-4); bottom: var(--mz-space-4); left: var(--mz-space-4); display: flex; justify-content: center; }
+.pk-toast .mz-alert { width: auto; }
+
+/* Vacíos */
+.pk-empty { display: flex; flex: 1; flex-direction: column; align-items: center; justify-content: center; gap: var(--mz-space-2); padding: var(--mz-space-6); color: var(--mz-text-secondary); text-align: center; }
+.pk-main .pk-empty :is(svg, canvas) { width: 32px; height: 32px; margin-bottom: var(--mz-space-1); }
+.pk-empty strong { color: var(--mz-text-primary); font: var(--mz-type-label); }
+.pk-empty p { max-width: 260px; margin: 0; font: var(--mz-type-body-sm); text-wrap: pretty; overflow-wrap: anywhere; }
+
+/* Solo para lectores de pantalla. */
+.pk-sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Ventana estrecha de escritorio: tres columnas más justas */
+@container pk-main (width < 1000px) {
+  .pk-main__grid { grid-template-columns: 216px 244px minmax(0, 1fr); }
+  .pk-detail__scroll { padding: var(--mz-space-4); }
+  .pk-detail__inner { gap: var(--mz-space-4); }
+}
+
+/* Móvil: una columna por paso */
+@container pk-main (width < 760px) {
+  .pk-main__grid { grid-template-columns: minmax(0, 1fr); }
+  .pk-bar { display: flex; gap: var(--mz-space-2); padding: 0 var(--mz-space-2) 0 var(--mz-space-4); }
+  .pk-bar__vault { display: none; }
+  .pk-search { flex: 1; margin: 0; }
+  .pk-bar__lock.mz-button { width: 44px; margin: 0; padding: 0; border-color: transparent; }
+  .pk-bar__lock span { display: none; }
+  .pk-main__grid > .pk-col { display: none; border: 0; }
+  .pk-main__grid[data-step="groups"] > .pk-col--groups,
+  .pk-main__grid[data-step="entries"] > .pk-col--entries,
+  .pk-main__grid[data-step="detail"] > .pk-col--detail { display: flex; }
+  .pk-col--groups { background: var(--mz-bg-canvas); }
+  .pk-back { display: inline-flex; margin-left: calc(-1 * var(--mz-space-3)); }
+  .pk-detail__back { display: flex; align-items: center; min-height: 56px; padding: 0 var(--mz-space-4); font: var(--mz-type-label); }
+  .pk-detail__scroll { padding-top: 0; }
+  .pk-group__pick, .pk-entry__title { font-size: 1rem; }
+}
+@container pk-main (width >= 760px) { .pk-detail__back { display: none; } }

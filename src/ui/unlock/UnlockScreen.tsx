@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import type { SessionState } from '../../state/session';
-import { CircleAlertIcon, FileIcon, LoaderCircleIcon } from '../icons';
+import { CircleAlertIcon, LoaderCircleIcon, LockIcon } from '../icons';
 import { ALERTS, FAILED_ALERT, WRONG_PASSWORD, type AlertMessage } from './messages';
 import { PasswordField } from './PasswordField';
 import { UnlockLayout } from './UnlockLayout';
@@ -92,7 +92,7 @@ export function UnlockScreen({ state, onPick, onUnlock }: UnlockScreenProps) {
   if (file) {
     subtitle = (
       <>
-        <FileIcon />
+        <LockIcon />
         <span>{file.name}</span>
       </>
     );

@@ -197,7 +197,19 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ========================================================================
-Iconos Lucide (https://lucide.dev): lock, file, eye, eye-off, circle-alert, loader-circle
+Iconos Lucide (https://lucide.dev): lock, eye, eye-off, circle-alert,
+loader-circle, search, x, chevron-left, chevron-right, chevron-down,
+folder, folder-open, search-x, mouse-pointer-click, key, globe,
+triangle-alert, server, folder-check, message-circle, puzzle,
+notebook-pen, plug, id-card, file-text, camera, rss, key-round, zap,
+scan-line, sparkles, disc-3, monitor, mail, settings, clipboard-check,
+file-plus, screen-share, battery-charging, inbox, save, hard-drive,
+file-question-mark, square-terminal, terminal, printer, layout-grid,
+play, sliders-horizontal, globe-lock, archive, landmark, computer,
+clock, mail-search, flag, cpu, trash-2, sticky-note, calendar-x, info,
+package, folder-archive, lock-open, file-lock, check, pen, image, book,
+list, user-key, wrench, house, star, bird, feather, apple,
+book-open-text, banknote, badge-check y smartphone.
 ========================================================================
 
 ISC License
@@ -217,7 +229,10 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ========================================================================
-Iconos Feather, de los que derivan lock, file, eye, eye-off y circle-alert
+Iconos Feather, de los que derivan lock, circle-alert, search, x,
+chevron-left, chevron-right, chevron-down, key, triangle-alert, server,
+rss, monitor, terminal, clock, trash-2, info, check, feather y
+smartphone.
 ========================================================================
 
 The MIT License (MIT) (for the Feather icons listed above)
