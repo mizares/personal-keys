@@ -1,0 +1,142 @@
+/* Pantalla de desbloqueo. Solo composición: colores, tipografía y controles vienen de mizares.css. */
+
+.pk-unlock {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100dvh;
+  padding: calc(var(--mz-space-6) + env(safe-area-inset-top))
+    calc(var(--mz-space-6) + env(safe-area-inset-right))
+    calc(var(--mz-space-6) + env(safe-area-inset-bottom))
+    calc(var(--mz-space-6) + env(safe-area-inset-left));
+  background: var(--mz-bg-canvas);
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+}
+
+.pk-unlock__main {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.pk-unlock__column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mz-space-8);
+  width: 100%;
+  max-width: 376px;
+}
+
+.pk-unlock__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--mz-space-2);
+  text-align: center;
+}
+
+/* Logotipo provisional: un candado hasta que exista el de la app. */
+.pk-unlock__logo {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 112px;
+  height: 112px;
+  margin-bottom: var(--mz-space-2);
+  border: var(--mz-border-width-2) solid var(--mz-border-accent);
+  border-radius: var(--mz-radius-pill);
+  background: var(--mz-bg-brand);
+  color: var(--mz-text-on-brand);
+}
+
+.pk-unlock__logo svg { width: 48px; height: 48px; }
+
+/* Firma de la marca. */
+.pk-unlock__footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--mz-space-2);
+  padding-top: var(--mz-space-4);
+  color: var(--mz-text-secondary);
+  font: var(--mz-type-title-md);
+}
+
+.pk-unlock__footer img { display: block; width: 40px; height: 40px; }
+
+.pk-unlock__title {
+  margin: 0;
+  color: var(--mz-text-accent);
+  font: var(--mz-type-display);
+  white-space: nowrap;
+}
+
+.pk-unlock__vault {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--mz-space-2);
+  max-width: 100%;
+  margin: 0;
+  color: var(--mz-text-secondary);
+}
+
+.pk-unlock__vault svg { flex: none; width: 18px; height: 18px; }
+
+.pk-unlock__vault span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pk-unlock__form {
+  display: flex;
+  flex-direction: column;
+  --pk-form-gap: var(--mz-space-4);
+  gap: var(--pk-form-gap);
+  margin: 0;
+}
+
+.pk-unlock__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mz-space-3);
+}
+
+/* El botón del ojo va dentro del campo; el texto nunca pasa por debajo. */
+.pk-password { position: relative; }
+.pk-password .mz-field__input { padding-right: 48px; }
+.pk-password .mz-icon-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: var(--mz-text-secondary);
+}
+
+/* La región de avisos vacía sigue en el árbol de accesibilidad, pero no suma separación. */
+.pk-unlock__alert:empty { margin-bottom: calc(-1 * var(--pk-form-gap)); }
+
+/* Ventana baja: logotipo y título más pequeños, botones en una fila. */
+@media (height < 600px) {
+  .pk-unlock__column { gap: var(--mz-space-4); }
+  .pk-unlock {
+    padding: calc(var(--mz-space-3) + env(safe-area-inset-top))
+      calc(var(--mz-space-6) + env(safe-area-inset-right))
+      calc(var(--mz-space-3) + env(safe-area-inset-bottom))
+      calc(var(--mz-space-6) + env(safe-area-inset-left));
+  }
+  .pk-unlock__logo { width: 64px; height: 64px; margin-bottom: 0; }
+  .pk-unlock__logo svg { width: 28px; height: 28px; }
+  .pk-unlock__footer { padding-top: var(--mz-space-2); }
+  .pk-unlock__footer img { width: 32px; height: 32px; }
+  .pk-unlock__title { font: var(--mz-type-title-lg); }
+  .pk-unlock__form { --pk-form-gap: var(--mz-space-3); }
+  .pk-unlock__actions { flex-direction: row; }
+  .pk-unlock__actions .mz-button { flex: 1; padding-inline: var(--mz-space-3); }
+}
+
+.pk-unlock__status { margin: 0; text-align: center; }

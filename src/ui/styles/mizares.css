@@ -1,0 +1,1040 @@
+/* Archivo generado desde tokens/ y components/ con `npm run build`. No editar a mano. */
+
+/* Archivo generado desde tokens/ con `npm run build`. No editar a mano. */
+
+:root {
+  --mz-color-neutral-0: #FFFFFF;
+  --mz-color-neutral-50: #F3E7C9;
+  --mz-color-neutral-100: #E8DCCA;
+  --mz-color-neutral-200: #D4CDC1;
+  --mz-color-neutral-300: #D7BEB4;
+  --mz-color-neutral-400: #BCA4A1;
+  --mz-color-neutral-500: #969094;
+  --mz-color-neutral-600: #78767B;
+  --mz-color-neutral-700: #5E5C64;
+  --mz-color-neutral-800: #46434C;
+  --mz-color-neutral-900: #2C2A32;
+  --mz-color-neutral-950: #0B0A0E;
+  --mz-color-plum-50: #FFF2FD;
+  --mz-color-plum-100: #FBE5F8;
+  --mz-color-plum-200: #F2CDEE;
+  --mz-color-plum-300: #E6AFE0;
+  --mz-color-plum-400: #D58ECF;
+  --mz-color-plum-500: #C170BB;
+  --mz-color-plum-600: #A752A1;
+  --mz-color-plum-700: #873A82;
+  --mz-color-plum-800: #5B1E57;
+  --mz-color-plum-900: #431740;
+  --mz-color-plum-950: #2B0F2A;
+  --mz-color-gold-50: #FEF6E4;
+  --mz-color-gold-100: var(--mz-color-neutral-50);
+  --mz-color-gold-200: #EFD8A6;
+  --mz-color-gold-300: #E1C076;
+  --mz-color-gold-400: #C8A24A;
+  --mz-color-gold-500: #B08D39;
+  --mz-color-gold-600: #927326;
+  --mz-color-gold-700: #735A1B;
+  --mz-color-gold-800: #564210;
+  --mz-color-gold-900: #362909;
+  --mz-color-gold-950: #1D1503;
+  --mz-color-green-100: #DBF2E0;
+  --mz-color-green-300: #82D399;
+  --mz-color-green-700: #006A34;
+  --mz-color-green-950: #0C2815;
+  --mz-color-red-100: #FEE4E3;
+  --mz-color-red-300: #FF9F9F;
+  --mz-color-red-700: #982B35;
+  --mz-color-red-950: #391516;
+  --mz-color-orange-100: #FEE6D8;
+  --mz-color-orange-300: #FFA571;
+  --mz-color-orange-700: #8B3F00;
+  --mz-color-orange-950: #361906;
+  --mz-color-blue-100: #DDEDFE;
+  --mz-color-blue-300: #8AC3FE;
+  --mz-color-blue-700: #0A5A9A;
+  --mz-color-blue-950: #0D2339;
+  --mz-font-display: 'Pixelify Sans', system-ui, sans-serif;
+  --mz-font-ui: 'Rubik', system-ui, sans-serif;
+  --mz-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --mz-type-display: 700 2.75rem/1.1 var(--mz-font-display);
+  --mz-type-title-lg: 700 2rem/1.2 var(--mz-font-display);
+  --mz-type-title-md: 700 1.5rem/1.2 var(--mz-font-display);
+  --mz-type-heading: 600 1.25rem/1.3 var(--mz-font-ui);
+  --mz-type-body: 400 1rem/1.5 var(--mz-font-ui);
+  --mz-type-label: 600 1rem/1.5 var(--mz-font-ui);
+  --mz-type-body-sm: 400 0.875rem/1.5 var(--mz-font-ui);
+  --mz-type-caption: 500 0.75rem/1.4 var(--mz-font-ui);
+  --mz-type-code: 400 0.875rem/1.5 var(--mz-font-mono);
+  --mz-space-1: 4px;
+  --mz-space-2: 8px;
+  --mz-space-3: 12px;
+  --mz-space-4: 16px;
+  --mz-space-6: 24px;
+  --mz-space-8: 32px;
+  --mz-space-12: 48px;
+  --mz-space-16: 64px;
+  --mz-radius-xs: 4px;
+  --mz-radius-sm: 8px;
+  --mz-radius-md: 12px;
+  --mz-radius-lg: 16px;
+  --mz-radius-pill: 999px;
+  --mz-border-width-1: 1px;
+  --mz-border-width-2: 2px;
+  --mz-focus-offset: 2px;
+  --mz-size-target: 44px;
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --mz-bg-canvas: var(--mz-color-neutral-950);
+  --mz-bg-surface: var(--mz-color-neutral-900);
+  --mz-bg-brand: var(--mz-color-plum-950);
+  --mz-text-primary: var(--mz-color-neutral-50);
+  --mz-text-secondary: var(--mz-color-neutral-400);
+  --mz-text-accent: var(--mz-color-gold-400);
+  --mz-text-disabled: var(--mz-color-neutral-600);
+  --mz-text-on-action: var(--mz-color-neutral-950);
+  --mz-text-on-brand: var(--mz-color-gold-400);
+  --mz-border-subtle: var(--mz-color-neutral-800);
+  --mz-border-strong: var(--mz-color-neutral-500);
+  --mz-border-accent: var(--mz-color-gold-400);
+  --mz-border-focus: var(--mz-color-gold-300);
+  --mz-action-bg: var(--mz-color-gold-400);
+  --mz-action-bg-hover: var(--mz-color-gold-300);
+  --mz-action-bg-active: var(--mz-color-gold-500);
+  --mz-status-success-fg: var(--mz-color-green-300);
+  --mz-status-success-bg: var(--mz-color-green-950);
+  --mz-status-error-fg: var(--mz-color-red-300);
+  --mz-status-error-bg: var(--mz-color-red-950);
+  --mz-status-warning-fg: var(--mz-color-orange-300);
+  --mz-status-warning-bg: var(--mz-color-orange-950);
+  --mz-status-info-fg: var(--mz-color-blue-300);
+  --mz-status-info-bg: var(--mz-color-blue-950);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --mz-bg-canvas: var(--mz-color-neutral-0);
+  --mz-bg-surface: var(--mz-color-gold-50);
+  --mz-bg-brand: var(--mz-color-plum-800);
+  --mz-text-primary: var(--mz-color-neutral-900);
+  --mz-text-secondary: var(--mz-color-neutral-700);
+  --mz-text-accent: var(--mz-color-plum-800);
+  --mz-text-disabled: var(--mz-color-neutral-500);
+  --mz-text-on-action: var(--mz-color-neutral-50);
+  --mz-text-on-brand: var(--mz-color-gold-300);
+  --mz-border-subtle: var(--mz-color-neutral-200);
+  --mz-border-strong: var(--mz-color-neutral-600);
+  --mz-border-accent: var(--mz-color-gold-600);
+  --mz-border-focus: var(--mz-color-plum-700);
+  --mz-action-bg: var(--mz-color-plum-800);
+  --mz-action-bg-hover: var(--mz-color-plum-700);
+  --mz-action-bg-active: var(--mz-color-plum-900);
+  --mz-status-success-fg: var(--mz-color-green-700);
+  --mz-status-success-bg: var(--mz-color-green-100);
+  --mz-status-error-fg: var(--mz-color-red-700);
+  --mz-status-error-bg: var(--mz-color-red-100);
+  --mz-status-warning-fg: var(--mz-color-orange-700);
+  --mz-status-warning-bg: var(--mz-color-orange-100);
+  --mz-status-info-fg: var(--mz-color-blue-700);
+  --mz-status-info-bg: var(--mz-color-blue-100);
+}
+
+/* Alerta: estado, icono y texto. El color del estado llega al icono y al botón de cerrar. */
+.mz-alert {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--mz-space-3);
+  width: 100%;
+  margin: 0;
+  padding: var(--mz-space-3) var(--mz-space-4);
+  border: var(--mz-border-width-1) solid;
+  border-radius: var(--mz-radius-sm);
+  font: var(--mz-type-body-sm);
+  overflow-wrap: anywhere;
+}
+
+.mz-alert--success {
+  background: var(--mz-status-success-bg);
+  color: var(--mz-status-success-fg);
+}
+
+.mz-alert--error {
+  background: var(--mz-status-error-bg);
+  color: var(--mz-status-error-fg);
+}
+
+.mz-alert--warning {
+  background: var(--mz-status-warning-bg);
+  color: var(--mz-status-warning-fg);
+}
+
+.mz-alert--info {
+  background: var(--mz-status-info-bg);
+  color: var(--mz-status-info-fg);
+}
+
+.mz-alert__icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+
+.mz-alert__body {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--mz-space-1);
+  min-width: 0;
+  margin: 0;
+  color: var(--mz-text-primary);
+}
+
+.mz-alert__title {
+  box-sizing: border-box;
+  margin: 0;
+  font: var(--mz-type-label);
+}
+
+.mz-alert__text {
+  box-sizing: border-box;
+  margin: 1px 0 0;
+  font: var(--mz-type-body-sm);
+}
+
+/* Dos clases: ganan al margen de mz-icon-button sin depender del orden. */
+.mz-alert .mz-alert__close {
+  margin: -9px -13px -9px 0;
+}
+
+/* display: flex anularía el atributo hidden. */
+.mz-alert[hidden],
+.mz-alert__body[hidden] {
+  display: none;
+}
+
+/* Cápsula informativa: no se pulsa. Sin variante es la neutra. */
+.mz-badge {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--mz-space-1);
+  min-height: 24px;
+  margin: 0;
+  padding: 0 var(--mz-space-2);
+  border: var(--mz-border-width-1) solid var(--mz-border-strong);
+  border-radius: var(--mz-radius-pill);
+  color: var(--mz-text-secondary);
+  font: var(--mz-type-caption);
+  white-space: nowrap;
+}
+
+/* display: inline-flex anularía el atributo hidden. */
+.mz-badge[hidden] {
+  display: none;
+}
+
+.mz-badge__icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.mz-badge--brand {
+  min-height: 32px;
+  padding: 0 var(--mz-space-4);
+  border: var(--mz-border-width-2) solid var(--mz-border-accent);
+  background: var(--mz-bg-brand);
+  color: var(--mz-text-on-brand);
+  font: var(--mz-type-body-sm);
+  font-weight: 500;
+}
+
+.mz-badge--success {
+  border-color: transparent;
+  background: var(--mz-status-success-bg);
+  color: var(--mz-status-success-fg);
+}
+
+.mz-badge--error {
+  border-color: transparent;
+  background: var(--mz-status-error-bg);
+  color: var(--mz-status-error-fg);
+}
+
+.mz-badge--warning {
+  border-color: transparent;
+  background: var(--mz-status-warning-bg);
+  color: var(--mz-status-warning-fg);
+}
+
+.mz-badge--info {
+  border-color: transparent;
+  background: var(--mz-status-info-bg);
+  color: var(--mz-status-info-fg);
+}
+
+.mz-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--mz-space-2);
+  min-height: var(--mz-size-target);
+  margin: 0;
+  padding: var(--mz-space-2) var(--mz-space-6);
+  border: var(--mz-border-width-2) solid transparent;
+  border-radius: var(--mz-radius-pill);
+  font: var(--mz-type-label);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* display: inline-flex anularía el atributo hidden. */
+.mz-button[hidden] {
+  display: none;
+}
+
+.mz-button--primary {
+  background: var(--mz-action-bg);
+  color: var(--mz-text-on-action);
+}
+
+.mz-button--primary:hover:not(:disabled, [aria-busy="true"]) {
+  background: var(--mz-action-bg-hover);
+}
+
+.mz-button--primary:active:not(:disabled, [aria-busy="true"]) {
+  background: var(--mz-action-bg-active);
+}
+
+.mz-button--secondary {
+  background: transparent;
+  color: var(--mz-text-accent);
+  border-color: var(--mz-text-accent);
+}
+
+.mz-button--secondary:hover:not(:disabled, [aria-busy="true"]) {
+  background: color-mix(in srgb, var(--mz-text-accent) 8%, transparent);
+}
+
+.mz-button--secondary:active:not(:disabled, [aria-busy="true"]) {
+  background: color-mix(in srgb, var(--mz-text-accent) 14%, transparent);
+}
+
+.mz-button:focus-visible {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
+
+.mz-button:disabled {
+  color: var(--mz-text-disabled);
+  border-color: var(--mz-border-subtle);
+  cursor: not-allowed;
+}
+
+.mz-button--primary:disabled {
+  background: var(--mz-bg-surface);
+}
+
+/* Solo cambia el aspecto: la app debe ignorar las pulsaciones mientras carga. */
+.mz-button[aria-busy="true"] {
+  cursor: progress;
+}
+
+.mz-button__icon,
+.mz-button__spinner {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.mz-button__spinner {
+  animation: mz-spin 1s linear infinite;
+}
+
+/* Los navegadores no siempre aplican hidden a un SVG. */
+.mz-button__spinner[hidden] {
+  display: none;
+}
+
+@keyframes mz-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mz-button__spinner {
+    animation-duration: 4s;
+  }
+}
+
+/* Botón solo con icono: toma el color de su contexto. Necesita aria-label. */
+.mz-icon-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--mz-size-target);
+  height: var(--mz-size-target);
+  margin: 0;
+  padding: 0;
+  border: var(--mz-border-width-2) solid transparent;
+  border-radius: var(--mz-radius-pill);
+  background: transparent;
+  color: inherit;
+  font: var(--mz-type-label);
+  cursor: pointer;
+}
+
+/* display: inline-flex anularía el atributo hidden. */
+.mz-icon-button[hidden] {
+  display: none;
+}
+
+.mz-icon-button--outlined {
+  border-color: var(--mz-text-accent);
+  color: var(--mz-text-accent);
+}
+
+.mz-icon-button:hover:not(:disabled, [aria-busy="true"]) {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.mz-icon-button:active:not(:disabled, [aria-busy="true"]) {
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+.mz-icon-button:focus-visible {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
+
+.mz-icon-button:disabled {
+  color: var(--mz-text-disabled);
+  cursor: not-allowed;
+}
+
+.mz-icon-button--outlined:disabled {
+  border-color: var(--mz-border-subtle);
+}
+
+.mz-icon-button[aria-busy="true"] {
+  cursor: progress;
+}
+
+.mz-icon-button__icon {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+/* Tarjeta. Con un enlace en el título, toda la tarjeta lleva a él. */
+.mz-card {
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--mz-space-4);
+  min-width: 0;
+  margin: 0;
+  padding: var(--mz-space-6);
+  border: var(--mz-border-width-1) solid var(--mz-border-subtle);
+  border-radius: var(--mz-radius-md);
+  background: var(--mz-bg-surface);
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+}
+
+.mz-card__title {
+  box-sizing: border-box;
+  margin: 0;
+  font: var(--mz-type-heading);
+}
+
+.mz-card__text {
+  box-sizing: border-box;
+  margin: 0;
+  font: var(--mz-type-body-sm);
+}
+
+.mz-card__badges {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--mz-space-3);
+  margin: 0;
+}
+
+/* display: flex anularía el atributo hidden. */
+.mz-card[hidden],
+.mz-card__badges[hidden] {
+  display: none;
+}
+
+/* El enlace cubre toda la tarjeta, borde incluido. */
+.mz-card__link::after {
+  content: "";
+  position: absolute;
+  inset: calc(0px - var(--mz-border-width-1));
+  border-radius: var(--mz-radius-md);
+}
+
+.mz-card:has(.mz-card__link:hover),
+.mz-card:has(.mz-card__link:active) {
+  border-color: var(--mz-text-accent);
+}
+
+/* El tinte va como imagen para sumarse al fondo de la tarjeta, no sustituirlo. */
+.mz-card:has(.mz-card__link:active) {
+  background-image: linear-gradient(
+    color-mix(in srgb, var(--mz-text-accent) 8%, transparent),
+    color-mix(in srgb, var(--mz-text-accent) 8%, transparent)
+  );
+}
+
+/* Pulsada, se tiñe la tarjeta: el tinte del enlace encima bajaría el contraste. */
+.mz-card .mz-card__link:active {
+  background: transparent;
+}
+
+.mz-card:has(.mz-card__link:focus-visible) {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
+
+/* Sin :has() el enlace conserva su propio anillo de foco. */
+@supports selector(:has(*)) {
+  .mz-card .mz-card__link:focus-visible {
+    outline: none;
+  }
+}
+
+/* Casilla, opción e interruptor: controles nativos redibujados, con su texto. */
+.mz-choice {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--mz-space-3);
+  min-height: var(--mz-size-target);
+  margin: 0;
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+  cursor: pointer;
+}
+
+/* Texto a un lado y control al otro, para listas de preferencias. */
+.mz-choice--split {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mz-choice:has(:disabled) {
+  color: var(--mz-text-disabled);
+  cursor: not-allowed;
+}
+
+.mz-choice-group {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--mz-space-8);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+}
+
+.mz-choice-group__title {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font: var(--mz-type-label);
+}
+
+/* display: flex e inline-flex anularían el atributo hidden. */
+.mz-choice[hidden],
+.mz-choice-group[hidden] {
+  display: none;
+}
+
+.mz-checkbox,
+.mz-radio,
+.mz-switch {
+  box-sizing: border-box;
+  appearance: none;
+  position: relative;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  border: var(--mz-border-width-2) solid var(--mz-border-strong);
+  background: var(--mz-bg-canvas);
+  font: inherit;
+  cursor: pointer;
+}
+
+.mz-checkbox {
+  border-radius: var(--mz-radius-xs);
+}
+
+.mz-radio {
+  border-radius: var(--mz-radius-pill);
+}
+
+.mz-switch {
+  width: 44px;
+  height: 24px;
+  border-radius: var(--mz-radius-pill);
+}
+
+.mz-checkbox:focus-visible,
+.mz-radio:focus-visible,
+.mz-switch:focus-visible {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
+
+.mz-checkbox:not(:disabled, [aria-invalid="true"]):hover,
+.mz-radio:not(:disabled):hover,
+.mz-switch:not(:disabled):hover,
+.mz-choice:hover .mz-checkbox:not(:disabled, [aria-invalid="true"]),
+.mz-choice:hover .mz-radio:not(:disabled),
+.mz-choice:hover .mz-switch:not(:disabled) {
+  border-color: var(--mz-text-accent);
+}
+
+.mz-checkbox:checked,
+.mz-checkbox:indeterminate,
+.mz-switch:checked {
+  border-color: var(--mz-action-bg);
+  background: var(--mz-action-bg);
+}
+
+.mz-radio:checked {
+  border-color: var(--mz-action-bg);
+}
+
+.mz-checkbox[aria-invalid="true"] {
+  border-color: var(--mz-status-error-fg);
+}
+
+/* Las marcas se dibujan con content-box: un reset de la app no cambia su tamaño. */
+.mz-checkbox::after,
+.mz-radio::after,
+.mz-switch::after {
+  box-sizing: content-box;
+  content: "";
+  position: absolute;
+}
+
+.mz-checkbox:checked::after {
+  top: 1px;
+  left: 5px;
+  width: 6px;
+  height: 11px;
+  border: solid var(--mz-text-on-action);
+  border-width: 0 var(--mz-border-width-2) var(--mz-border-width-2) 0;
+  transform: rotate(45deg);
+}
+
+/* A medias: la barra sustituye a la marca, también si el control está marcado. */
+.mz-checkbox:indeterminate::after {
+  top: 7px;
+  left: 3px;
+  width: 10px;
+  height: 2px;
+  border: 0;
+  background: var(--mz-text-on-action);
+  transform: none;
+}
+
+.mz-radio:checked::after {
+  inset: 3px;
+  border-radius: var(--mz-radius-pill);
+  background: var(--mz-action-bg);
+}
+
+.mz-switch::after {
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: var(--mz-radius-pill);
+  background: var(--mz-border-strong);
+  transition: transform 0.15s;
+}
+
+.mz-switch:checked::after {
+  background: var(--mz-text-on-action);
+  transform: translateX(20px);
+}
+
+/* Deshabilitado va al final: gana a marcado y a error. */
+.mz-checkbox:disabled,
+.mz-radio:disabled,
+.mz-switch:disabled {
+  border-color: var(--mz-border-subtle);
+  background: var(--mz-bg-surface);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.mz-checkbox:disabled::after {
+  border-color: var(--mz-text-disabled);
+}
+
+.mz-checkbox:disabled:indeterminate::after,
+.mz-radio:disabled::after,
+.mz-switch:disabled::after {
+  background: var(--mz-text-disabled);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mz-switch::after {
+    transition: none;
+  }
+}
+
+/* Con colores forzados se pierden los rellenos: vuelve el control del sistema. */
+@media (forced-colors: active) {
+  .mz-checkbox,
+  .mz-radio,
+  .mz-switch {
+    appearance: auto;
+  }
+
+  .mz-checkbox::after,
+  .mz-radio::after,
+  .mz-switch::after {
+    content: none;
+  }
+}
+
+.mz-field {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--mz-space-1);
+  width: 100%;
+  margin: 0;
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+}
+
+.mz-field__label {
+  box-sizing: border-box;
+  margin: 0;
+  font: var(--mz-type-label);
+}
+
+.mz-field__optional {
+  color: var(--mz-text-secondary);
+  font: var(--mz-type-body);
+}
+
+.mz-field__input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--mz-size-target);
+  margin: 0;
+  padding: var(--mz-space-2) var(--mz-space-3);
+  border: var(--mz-border-width-1) solid var(--mz-border-strong);
+  border-radius: var(--mz-radius-sm);
+  background: var(--mz-bg-canvas);
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+}
+
+.mz-field__input::placeholder {
+  color: var(--mz-text-secondary);
+  opacity: 1;
+}
+
+.mz-field__input:focus-visible {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
+
+/* La sombra interior hace que el borde se vea de 2px sin mover el contenido. */
+.mz-field__input[aria-invalid="true"] {
+  border-color: var(--mz-status-error-fg);
+  box-shadow: inset 0 0 0 var(--mz-border-width-1) var(--mz-status-error-fg);
+}
+
+.mz-field__input:disabled {
+  border-color: var(--mz-border-subtle);
+  background: var(--mz-bg-surface);
+  box-shadow: none;
+  color: var(--mz-text-disabled);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.mz-field__input:disabled::placeholder {
+  color: var(--mz-text-disabled);
+}
+
+.mz-field__help {
+  box-sizing: border-box;
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--mz-text-secondary);
+  font: var(--mz-type-body-sm);
+}
+
+/* Mensaje de error o éxito: también se usa fuera de un campo. */
+.mz-message {
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--mz-space-2);
+  margin: 0;
+  font: var(--mz-type-body-sm);
+  overflow-wrap: anywhere;
+}
+
+.mz-message--error {
+  color: var(--mz-status-error-fg);
+}
+
+.mz-message--success {
+  color: var(--mz-status-success-fg);
+}
+
+.mz-message__icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+}
+
+/* display: flex anularía el atributo hidden. */
+.mz-field[hidden],
+.mz-message[hidden] {
+  display: none;
+}
+
+/* Con colores forzados no hay sombras: el grosor pasa al borde. */
+@media (forced-colors: active) {
+  .mz-field__input[aria-invalid="true"] {
+    border-width: var(--mz-border-width-2);
+  }
+}
+
+/*
+ * Cabecera: marca, enlaces y cambio de tema. Desde 48rem los enlaces van en línea; por debajo
+ * ocupan su propia fila y la app puede plegarlos con un botón.
+ */
+.mz-header {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--mz-space-8);
+  min-height: 64px;
+  margin: 0;
+  padding: var(--mz-space-2) var(--mz-space-6);
+  border-bottom: var(--mz-border-width-1) solid var(--mz-border-subtle);
+  background: var(--mz-bg-canvas);
+  color: var(--mz-text-primary);
+  font: var(--mz-type-body);
+  /* En ancho, `order` mueve el botón de tema al final: el tabulador sigue lo que se ve. */
+  reading-flow: flex-visual;
+}
+
+/* Su alto llena la cabecera: abrir el menú no mueve la primera fila. */
+.mz-header__brand {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  min-height: calc(64px - var(--mz-space-2) - var(--mz-space-2) - var(--mz-border-width-1));
+  margin: 0;
+  border-radius: var(--mz-radius-xs);
+  color: var(--mz-text-accent);
+  font: var(--mz-type-title-md);
+  text-decoration: none;
+}
+
+.mz-header__nav {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: var(--mz-space-2);
+  min-width: 0;
+  margin: 0;
+}
+
+.mz-header__link {
+  box-sizing: border-box;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--mz-size-target);
+  margin: 0;
+  padding: 0 var(--mz-space-3);
+  border-radius: var(--mz-radius-sm);
+  color: var(--mz-text-secondary);
+  font: var(--mz-type-label);
+  text-decoration: none;
+}
+
+.mz-header__link:hover {
+  color: var(--mz-text-primary);
+}
+
+.mz-header__link:active {
+  background: color-mix(in srgb, var(--mz-text-accent) 14%, transparent);
+  color: var(--mz-text-primary);
+}
+
+.mz-header__link[aria-current="page"] {
+  color: var(--mz-text-accent);
+}
+
+/* La marca de la página actual es un borde: se ve también con colores forzados. */
+.mz-header__link[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  right: var(--mz-space-3);
+  bottom: var(--mz-space-1);
+  left: var(--mz-space-3);
+  border-bottom: var(--mz-border-width-2) solid;
+}
+
+.mz-header__brand:focus-visible,
+.mz-header__link:focus-visible {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
+
+/* Dos clases: el botón de tema es también mz-button, que pone su propio margen. */
+.mz-header .mz-header__theme {
+  position: relative;
+  order: 1;
+  margin-left: auto;
+}
+
+/* Los navegadores no siempre aplican hidden a un SVG. */
+.mz-header__theme .mz-button__icon[hidden] {
+  display: none;
+}
+
+.mz-header__icon-close {
+  display: none;
+}
+
+.mz-header__toggle[aria-expanded="true"] .mz-header__icon-menu {
+  display: none;
+}
+
+.mz-header__toggle[aria-expanded="true"] .mz-header__icon-close {
+  display: block;
+}
+
+/* display: flex e inline-flex anularían el atributo hidden. */
+.mz-header[hidden],
+.mz-header__brand[hidden],
+.mz-header__nav[hidden],
+.mz-header__link[hidden] {
+  display: none;
+}
+
+@media (width >= 48rem) {
+  .mz-header .mz-header__toggle {
+    display: none;
+  }
+}
+
+@media (width < 48rem) {
+  .mz-header {
+    column-gap: var(--mz-space-2);
+    padding: var(--mz-space-2) var(--mz-space-4);
+  }
+
+  .mz-header__brand {
+    margin-right: auto;
+  }
+
+  /* Solo el icono: el texto se oculta a la vista pero sigue dando nombre al botón. */
+  .mz-header .mz-header__theme {
+    order: 0;
+    width: var(--mz-size-target);
+    height: var(--mz-size-target);
+    margin-left: 0;
+    padding: 0;
+  }
+
+  .mz-header__theme-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .mz-header__nav {
+    order: 1;
+    flex-basis: calc(100% + var(--mz-space-4) + var(--mz-space-4));
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: var(--mz-space-1);
+    margin: var(--mz-space-2) calc(0px - var(--mz-space-4)) calc(0px - var(--mz-space-2));
+    padding: var(--mz-space-2);
+    border-top: var(--mz-border-width-1) solid var(--mz-border-subtle);
+  }
+
+  .mz-header__link[aria-current="page"]::after {
+    top: 10px;
+    right: auto;
+    bottom: 10px;
+    left: 0;
+    border-bottom: 0;
+    border-left: var(--mz-border-width-2) solid;
+  }
+
+  /* Solo un botón visible y cerrado pliega el menú: sin JavaScript los enlaces siempre se ven. */
+  .mz-header__toggle[aria-expanded="false"]:not([hidden]) ~ .mz-header__nav {
+    display: none;
+  }
+}
+
+.mz-link {
+  box-sizing: border-box;
+  margin: 0;
+  border-radius: var(--mz-radius-xs);
+  color: var(--mz-text-accent);
+  font: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--mz-border-width-1);
+  text-underline-offset: 4px;
+}
+
+.mz-link:hover {
+  text-decoration-thickness: var(--mz-border-width-2);
+}
+
+.mz-link:active {
+  background: color-mix(in srgb, var(--mz-text-accent) 14%, transparent);
+  text-decoration-thickness: var(--mz-border-width-2);
+}
+
+.mz-link:focus-visible {
+  outline: var(--mz-border-width-2) solid var(--mz-border-focus);
+  outline-offset: var(--mz-focus-offset);
+}
