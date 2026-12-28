@@ -1,5 +1,5 @@
-import { ByteUtils, Consts, Credentials, Kdbx, KdbxError } from 'kdbxweb';
-import type { KdbxEntry, KdbxGroup, KdbxUuid, ProtectedValue } from 'kdbxweb';
+import { ByteUtils, Consts, Credentials, Kdbx, KdbxError, ProtectedValue } from 'kdbxweb';
+import type { KdbxEntry, KdbxGroup, KdbxUuid } from 'kdbxweb';
 import { registerArgon2 } from './argon2';
 import { VaultError, type VaultErrorCode } from './errors';
 import { standardIcon } from './icons';
@@ -53,6 +53,11 @@ function readMeta(db: Kdbx): VaultMeta {
   else if (db.versionMajor === 4 && db.versionMinor === 1) kdbxVersion = '4.1';
   else throw new VaultError('UNSUPPORTED_FORMAT');
   return { name: db.meta.name ?? '', kdbxVersion, kdf: readKdf(db) };
+}
+
+/** Wraps a typed password so the plain string is not passed around. */
+export function protectPassword(text: string): ProtectedValue {
+  return ProtectedValue.fromString(text);
 }
 
 export async function openVault(
