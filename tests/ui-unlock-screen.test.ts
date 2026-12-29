@@ -2,7 +2,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import type { SessionErrorCode } from '../src/state/session';
-import { UnlockedPlaceholder } from '../src/ui/UnlockedPlaceholder';
+import { LockIcon } from '../src/ui/icons';
 import { UnlockScreen } from '../src/ui/unlock/UnlockScreen';
 
 type State = Parameters<typeof UnlockScreen>[0]['state'];
@@ -67,7 +67,8 @@ describe('UnlockScreen states', () => {
   it('shows the file and the password form when locked', () => {
     const html = render({ status: 'locked', file: FILE, error: null });
 
-    expect(html).toContain('<span>personal.kdbx</span>');
+    const padlock = renderToStaticMarkup(createElement(LockIcon));
+    expect(html).toContain(`${padlock}<span>personal.kdbx</span>`);
     expect(html).toContain('Contraseña maestra</label>');
     expect(labels(html)).toEqual(['Desbloquear', 'Cambiar bóveda']);
     expect(buttons(html).some((button) => disabled(button.tag))).toBe(false);
@@ -102,17 +103,6 @@ describe('UnlockScreen states', () => {
     );
     expect(buttons(html)).toEqual([]);
     expect(input(html)).toBe('');
-  });
-
-  it('shows the provisional screen when unlocked', () => {
-    const html = renderToStaticMarkup(
-      createElement(UnlockedPlaceholder, { fileName: FILE.name, onLock: () => {} }),
-    );
-
-    expect(html).toContain('<span>personal.kdbx</span>');
-    expect(html).toContain('Bóveda desbloqueada');
-    expect(labels(html)).toEqual(['Bloquear']);
-    expect(html).not.toContain('autofocus');
   });
 });
 

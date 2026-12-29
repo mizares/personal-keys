@@ -83,3 +83,27 @@ export async function readVaultFile(): Promise<ArrayBuffer> {
   const bytes = await invokeVaultFile<ArrayBuffer | number[]>('read_vault_file', 'read-failed');
   return bytes instanceof ArrayBuffer ? bytes : new Uint8Array(bytes).buffer;
 }
+
+const OPEN_URL_ERROR_CODES = ['unsupported-url', 'open-failed'] as const;
+
+export type OpenUrlErrorCode = (typeof OPEN_URL_ERROR_CODES)[number];
+
+/** Failure of `openUrl`, carrying one fixed code and no other detail (never the URL). */
+export class OpenUrlError extends Error {
+  constructor(readonly code: OpenUrlErrorCode) {
+    super(code);
+    this.name = 'OpenUrlError';
+  }
+}
+
+/**
+ * Opens `url` in the default browser and resolves when macOS accepts it. Only
+ * absolute `http`/`https` URLs with a host are opened; Rust enforces it.
+ */
+export async function openUrl(url: string): Promise<void> {
+  try {
+    await invoke('open_url', { url });
+  } catch (error) {
+    throw new OpenUrlError(OPEN_URL_ERROR_CODES.find((code) => code === error) ?? 'open-failed');
+  }
+}
