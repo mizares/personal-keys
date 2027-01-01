@@ -45,7 +45,7 @@ describe('UnlockScreen states', () => {
   it('shows only the brand and footer while loading', () => {
     const html = render({ status: 'loading' });
 
-    expect(html).toContain('Personal Keys</h1>');
+    expect(html).toMatch(/<h1[^>]*><img[^>]* alt="Personal Keys"\/><\/h1>/);
     expect(html).toContain('<span>mizares</span>');
     expect(html).toContain(EMPTY_ALERT);
     expect(buttons(html)).toEqual([]);

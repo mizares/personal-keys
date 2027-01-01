@@ -272,6 +272,15 @@ describe('TopBar', () => {
     expect(input).toContain('spellcheck="false"');
     expect(html).toContain('<span>a&amp;b.kdbx</span>');
   });
+
+  it('shows the isotype beside the file name and keeps the padlock on the lock button', () => {
+    const html = render('');
+    const padlock = renderToStaticMarkup(createElement(LockIcon));
+
+    expect(html).toMatch(/<img[^>]* alt=""\/><span>a&amp;b\.kdbx<\/span>/);
+    expect(html).toContain(`${padlock}<span>Bloquear</span>`);
+    expect(html.split(padlock)).toHaveLength(2);
+  });
 });
 
 describe('MainScreen', () => {
