@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import isotype from '../assets/isotype.png';
 import { LockIcon, SearchIcon, XIcon } from '../icons';
 
 type TopBarProps = {
@@ -20,7 +21,7 @@ export function TopBar({ fileName, query, onQueryChange, onLock }: TopBarProps) 
   return (
     <header className="pk-bar">
       <div className="pk-bar__vault">
-        <LockIcon />
+        <img src={isotype} width="32" height="32" alt="" />
         <span>{fileName}</span>
       </div>
       <div className="pk-search">

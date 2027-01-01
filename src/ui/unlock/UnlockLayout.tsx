@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import cat from '../assets/cat.png';
-import { LockIcon } from '../icons';
+import logotype from '../assets/logotype.png';
 import './unlock.css';
 
 type UnlockLayoutProps = {
@@ -16,10 +16,15 @@ export function UnlockLayout({ subtitle, children }: UnlockLayoutProps) {
       <main className="pk-unlock__main">
         <div className="pk-unlock__column">
           <div className="pk-unlock__brand">
-            <div className="pk-unlock__logo">
-              <LockIcon />
-            </div>
-            <h1 className="pk-unlock__title">Personal Keys</h1>
+            <h1 className="pk-unlock__title">
+              <img
+                className="pk-unlock__logo"
+                src={logotype}
+                width="200"
+                height="193"
+                alt="Personal Keys"
+              />
+            </h1>
             {subtitle && <p className="pk-unlock__vault">{subtitle}</p>}
           </div>
           {children}

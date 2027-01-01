@@ -38,22 +38,9 @@
   text-align: center;
 }
 
-/* Logotipo provisional: un candado hasta que exista el de la app. */
-.pk-unlock__logo {
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 112px;
-  height: 112px;
-  margin-bottom: var(--mz-space-2);
-  border: var(--mz-border-width-2) solid var(--mz-border-accent);
-  border-radius: var(--mz-radius-pill);
-  background: var(--mz-bg-brand);
-  color: var(--mz-text-on-brand);
-}
-
-.pk-unlock__logo svg { width: 48px; height: 48px; }
+/* El logotipo ya lleva el nombre de la app; width y height del <img> le reservan el hueco. */
+.pk-unlock__title { margin: 0; }
+.pk-unlock__logo { display: block; width: 200px; height: auto; }
 
 /* Firma de la marca. */
 .pk-unlock__footer {
@@ -67,13 +54,6 @@
 }
 
 .pk-unlock__footer img { display: block; width: 40px; height: 40px; }
-
-.pk-unlock__title {
-  margin: 0;
-  color: var(--mz-text-accent);
-  font: var(--mz-type-display);
-  white-space: nowrap;
-}
 
 .pk-unlock__vault {
   display: flex;
@@ -120,7 +100,7 @@
 /* La región de avisos vacía sigue en el árbol de accesibilidad, pero no suma separación. */
 .pk-unlock__alert:empty { margin-bottom: calc(-1 * var(--pk-form-gap)); }
 
-/* Ventana baja: logotipo y título más pequeños, botones en una fila. */
+/* Ventana baja: logotipo más pequeño, botones en una fila. */
 @media (height < 600px) {
   .pk-unlock__column { gap: var(--mz-space-4); }
   .pk-unlock {
@@ -129,11 +109,9 @@
       calc(var(--mz-space-3) + env(safe-area-inset-bottom))
       calc(var(--mz-space-6) + env(safe-area-inset-left));
   }
-  .pk-unlock__logo { width: 64px; height: 64px; margin-bottom: 0; }
-  .pk-unlock__logo svg { width: 28px; height: 28px; }
+  .pk-unlock__logo { width: 112px; }
   .pk-unlock__footer { padding-top: var(--mz-space-2); }
   .pk-unlock__footer img { width: 32px; height: 32px; }
-  .pk-unlock__title { font: var(--mz-type-title-lg); }
   .pk-unlock__form { --pk-form-gap: var(--mz-space-3); }
   .pk-unlock__actions { flex-direction: row; }
   .pk-unlock__actions .mz-button { flex: 1; padding-inline: var(--mz-space-3); }
